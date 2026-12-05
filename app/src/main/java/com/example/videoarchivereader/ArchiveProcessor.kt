@@ -375,7 +375,7 @@ object ArchiveProcessor {
                 }
                 else -> {
                     file?.delete()
-                    if (extractOperationResult == ExtractOperationResult.DATA_ERROR && password != null) {
+                    if (extractOperationResult == ExtractOperationResult.DATAERROR && password != null) {
                         passwordError = true
                     } else if (errorMessage == null) {
                         errorMessage = "解压失败（${extractOperationResult.name}）"
